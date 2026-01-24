@@ -12,7 +12,7 @@
   "devDependencies": {
     "browser-sync": "^2.26.7",
     "del": "^5.1.0",
-    "gulp": "^3.9.1",
+    "gulp": "^5.0.1",
     "gulp-iconfont": "^10.0.3",
     "gulp-iconfont-css": "^3.0.0",
     "gulp-imagemin": "^7.1.0",
